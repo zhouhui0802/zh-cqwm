@@ -11,3 +11,7 @@ sky:
     access-key-id: LTAI5tAdfAg1oaZ9SY4XgGtv
     access-key-secret: 9DqBhFVIWbOjLEDAsHGMkHAqi8j9ts
     bucket-name: zhouhui-srb
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
